@@ -25,4 +25,6 @@ results/processed/
 # Python distribution files
 dist/
 build/
-*.egg-info/data/raw/
+*.egg-info/
+# Raw dataset
+data/raw/
