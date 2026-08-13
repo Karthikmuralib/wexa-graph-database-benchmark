@@ -1,0 +1,7 @@
+workload,fastest_database,fastest_mean_ms
+point_lookup,Neo4j,1.121936840008948
+one_hop_traversal,Neo4j,1.065552020001178
+two_hop_traversal,Neo4j,1.0658208299999388
+three_hop_traversal,Neo4j,1.2381197799987604
+indexed_filtered_lookup,Neo4j,1.174685719993704
+group_by_aggregation,Neo4j,24.260298309997324

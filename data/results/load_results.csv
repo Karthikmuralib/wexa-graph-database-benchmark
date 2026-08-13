@@ -1,0 +1,4 @@
+database,nodes,relationships,load_time_seconds,nodes_per_second,relationships_per_second
+Neo4j,111754,250000,18.16,6153.93,13766.7
+CognoDB,111754,250000,30.548,3658.36,8183.97
+CognoDB,111754,250000,31.51,3546.57,7933.88

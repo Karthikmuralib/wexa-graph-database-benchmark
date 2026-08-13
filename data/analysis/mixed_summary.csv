@@ -1,0 +1,4 @@
+database,average_throughput_ops_sec,total_operations,total_errors
+CognoDB,57.32932159138704,1757,0
+Memgraph,1.0162725141771793,146,0
+Neo4j,1229.6349576796272,37096,0

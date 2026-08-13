@@ -1,0 +1,4 @@
+database,concurrency,duration_seconds,total_operations,reads,writes,errors,throughput_ops_sec
+memgraph,1,10.044219499999599,11,8,3,0,1.0951572693130052
+memgraph,10,35.18377060000057,37,30,7,0,1.0516212267482041
+memgraph,40,108.64274709999881,98,77,21,0,0.9020390464703287
